@@ -1,0 +1,2 @@
+# Smart-Building-Security-Access-Control-and-IoT-Monitoring-System
+# Smart Building Security &amp; Access Control System  An embedded security and access-control system developed using the **LPC2129 ARM7 microcontroller**. It combines **RFID, 4×4 keypad, PIR motion detection, DS1307 RTC, I2C EEPROM, 16×2 LCD, and UART** to provide user authentication, monitoring, event logging, and secure access control.
