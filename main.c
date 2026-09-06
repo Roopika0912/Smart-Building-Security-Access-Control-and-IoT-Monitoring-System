@@ -13,7 +13,7 @@ int main()
 
 	while(1)
 	{
-		uart0_tx_strin("Waiting for motion\r\n");
+		uart0_tx_string("Waiting for motion\r\n");
 		if(pir)
 		{
 			uart0_tx_string("Motion detected\r\n");
